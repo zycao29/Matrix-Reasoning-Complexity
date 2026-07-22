@@ -1,0 +1,67 @@
+================================= baseline ======================================
+python3 inference_baseline.py \
+  --data_dir /home/zycao/SU/2025Fall/Fluid_Intelligence/RPM/rpm/rpm_claude_1 \
+  --prompt_file prompt.txt \
+  --output_csv ../out/answers_baseline.csv
+
+
+python3 inference_baseline.py \
+  --data_dir /home/zycao/SU/2025Fall/Fluid_Intelligence/RPM/rpm/rpm_gemini_2 \
+  --prompt_file prompt.txt \
+  --output_csv ../out/answers_baseline_gemini_2_02.csv
+
+================================ openai api ======================================
+OPENAI_API_KEY=your_api_key_here 
+
+python3 inference_openai.py \
+  --image_path /home/zycao/SU/2025Fall/Fluid_Intelligence/RPM/rpm/rpm_gemini_2 \
+  --model gpt-5-mini \
+  --detail low
+  --output_csv ../out/answers_openai_gpt_5_mini.csv
+
+python3 inference_openai.py \
+  --image_path /home/zycao/SU/2025Fall/Fluid_Intelligence/RPM/APM1 \
+  --model gpt-5.4-nano \
+  --choice_type letter \
+  --detail low \
+  --output_csv ../out/answers_openai_gpt_5_4_nano_apm_1.csv
+
+
+
+python3 evaluate_accuracy.py \
+  --pred_csv ../out/answers_openai_gpt_5_mini.csv \
+  --answer_key ../rpm_gemini_2/answer_key.text
+
+================================= make json ======================================
+python3 make_jsonl.py \
+  --image_dir /home/zycao/SU/2025Fall/Fluid_Intelligence/RPM/RPM_Claude_v1/data \
+  --answer_key /home/zycao/SU/2025Fall/Fluid_Intelligence/RPM/RPM_Claude_v1/answer_key.text \
+  --output_jsonl /home/zycao/SU/2025Fall/Fluid_Intelligence/RPM/sft/data.jsonl
+
+python3 make_jsonl.py \
+  --image_dir /home/zycao/SU/2025Fall/Fluid_Intelligence/RPM/rpm/rpm_gemini_2 \
+  --answer_key /home/zycao/SU/2025Fall/Fluid_Intelligence/RPM/rpm/rpm_gemini_2/answer_key.text \
+  --output_jsonl /home/zycao/SU/2025Fall/Fluid_Intelligence/RPM/rpm/script/sft/data.jsonl
+
+=================================== SFT ========================================
+python3 sft.py \
+  --data_jsonl ../data.jsonl \
+  --output_root ../out/model 
+
+python3 sft.py \
+  --data_jsonl ./sft/data.jsonl \
+  --output_root ./out/model
+
+================================= final model ======================================
+python3 solver.py \
+  --data_dir /home/zycao/SU/2025Fall/Fluid_Intelligence/RPM/RPM_Claude_v2/data \
+  --prompt_file prompt.txt \
+  --adapter_path ../out/model/final_model \
+  --output_csv ../out/finetuned_answers.csv
+
+
+python3 solver.py \
+  --data_dir /home/zycao/SU/2025Fall/Fluid_Intelligence/RPM/rpm/rpm_gemini_1 \
+  --prompt_file prompt2.txt \
+  --adapter_path ./out/model/final_model \
+  --output_csv ./out/finetuned_answers.csv

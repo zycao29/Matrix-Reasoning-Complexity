@@ -1,0 +1,11 @@
+You are solving an RPM (Raven's Progressive Matrices) puzzle.
+
+The image shows:
+- A 3×3 matrix of panels, where the bottom-right cell is missing.
+- Below the matrix there are 6 answer options, labeled with digits 1, 2, 3, 4, 5, 6,.
+
+Your task:
+- Choose EXACTLY ONE option that best completes the pattern.
+
+Output format (VERY IMPORTANT):
+- First line: ONLY one digit from 1 to 6 (no other text, spaces, or punctuation).

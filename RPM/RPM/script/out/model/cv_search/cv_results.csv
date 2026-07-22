@@ -1,0 +1,3 @@
+config_name,mean_accuracy,std_accuracy,name,num_train_epochs,learning_rate,gradient_accumulation_steps,per_device_train_batch_size,per_device_eval_batch_size,lora_r,lora_alpha,lora_dropout
+cfg2,0.0,0.0,cfg2,12,0.0001,8,1,1,16,32,0.05
+cfg3,0.0,0.0,cfg3,8,0.0002,8,1,1,16,32,0.05

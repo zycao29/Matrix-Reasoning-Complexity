@@ -1,0 +1,87 @@
+{
+  "missing_position": {
+    "row": 2,
+    "col": 2
+  },
+  "observed_cells": [
+    {
+      "row": 0,
+      "col": 0,
+      "line": "slash",
+      "corner": "tl"
+    },
+    {
+      "row": 0,
+      "col": 1,
+      "line": "vertical",
+      "corner": "tr"
+    },
+    {
+      "row": 0,
+      "col": 2,
+      "line": "backslash",
+      "corner": "br"
+    },
+    {
+      "row": 1,
+      "col": 0,
+      "line": "horizontal",
+      "corner": "bl"
+    },
+    {
+      "row": 1,
+      "col": 1,
+      "line": "slash",
+      "corner": "tl"
+    },
+    {
+      "row": 1,
+      "col": 2,
+      "line": "vertical",
+      "corner": "tr"
+    },
+    {
+      "row": 2,
+      "col": 0,
+      "line": "backslash",
+      "corner": "br"
+    },
+    {
+      "row": 2,
+      "col": 1,
+      "line": "horizontal",
+      "corner": "bl"
+    }
+  ],
+  "options": {
+    "A": {
+      "line": "slash",
+      "corner": "tr"
+    },
+    "B": {
+      "line": "vertical",
+      "corner": "br"
+    },
+    "C": {
+      "line": "slash",
+      "corner": "tl"
+    },
+    "D": {
+      "line": "slash",
+      "corner": "br"
+    },
+    "E": {
+      "line": "vertical",
+      "corner": "tl"
+    },
+    "F": {
+      "line": "horizontal",
+      "corner": "tl"
+    }
+  },
+  "correct_label": "C",
+  "rules_expl": {
+    "line": "Reading-order rotation by +90\u00b0 each step: slash \u2192 vertical \u2192 backslash \u2192 horizontal \u2192 slash ...",
+    "shape": "Exactly one shape per cell (black square). Corner cycles TL\u2192TR\u2192BR\u2192BL in reading order."
+  }
+}

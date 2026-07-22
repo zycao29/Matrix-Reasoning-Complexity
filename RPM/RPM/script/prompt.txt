@@ -1,0 +1,14 @@
+You are solving an RPM (Raven's Progressive Matrices) puzzle.
+
+The image shows a matrix puzzle with one missing cell and several answer options.
+
+Your task:
+- Choose EXACTLY ONE option that best completes the pattern.
+
+Output rules (VERY IMPORTANT):
+- Output EXACTLY one digit on the first line.
+- Do not output any explanation.
+- Do not output any extra words.
+- Do not output punctuation.
+
+

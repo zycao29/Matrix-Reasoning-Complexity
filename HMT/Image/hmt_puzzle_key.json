@@ -1,0 +1,112 @@
+{
+  "missing_position": {
+    "row": 2,
+    "col": 2
+  },
+  "observed_cells": [
+    {
+      "row": 0,
+      "col": 0,
+      "diag": "slash",
+      "bar": "horizontal",
+      "corner": "tl"
+    },
+    {
+      "row": 0,
+      "col": 1,
+      "diag": "slash",
+      "bar": "vertical",
+      "corner": "tr"
+    },
+    {
+      "row": 0,
+      "col": 2,
+      "diag": "slash",
+      "bar": "horizontal",
+      "corner": "br"
+    },
+    {
+      "row": 1,
+      "col": 0,
+      "diag": "backslash",
+      "bar": "horizontal",
+      "corner": "bl"
+    },
+    {
+      "row": 1,
+      "col": 1,
+      "diag": "backslash",
+      "bar": "vertical",
+      "corner": "tl"
+    },
+    {
+      "row": 1,
+      "col": 2,
+      "diag": "backslash",
+      "bar": "horizontal",
+      "corner": "tr"
+    },
+    {
+      "row": 2,
+      "col": 0,
+      "diag": "slash",
+      "bar": "horizontal",
+      "corner": "br"
+    },
+    {
+      "row": 2,
+      "col": 1,
+      "diag": "slash",
+      "bar": "vertical",
+      "corner": "bl"
+    }
+  ],
+  "options": {
+    "A": {
+      "diag": "slash",
+      "bar": "horizontal",
+      "corner": "br"
+    },
+    "B": {
+      "diag": "slash",
+      "bar": "horizontal",
+      "corner": "bl"
+    },
+    "C": {
+      "diag": "slash",
+      "bar": "none",
+      "corner": "tr"
+    },
+    "D": {
+      "diag": "backslash",
+      "bar": "vertical",
+      "corner": "tr"
+    },
+    "E": {
+      "diag": "slash",
+      "bar": "vertical",
+      "corner": "tr"
+    },
+    "F": {
+      "diag": "slash",
+      "bar": "horizontal",
+      "corner": "tl"
+    },
+    "G": {
+      "diag": "slash",
+      "bar": "horizontal",
+      "corner": "tr"
+    },
+    "H": {
+      "diag": "backslash",
+      "bar": "horizontal",
+      "corner": "tr"
+    }
+  },
+  "correct_label": "G",
+  "rules_expl": {
+    "diagonal": "Row parity: rows 0 and 2 use '/', row 1 uses '\\'.",
+    "bar": "Column parity: even columns have a horizontal bar; odd columns have a vertical bar.",
+    "icon": "Icon cycles corners TL\u2192TR\u2192BR\u2192BL as we scan left-to-right, top-to-bottom."
+  }
+}
